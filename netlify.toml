@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+  command = "echo 'DJ Jose Tenerife: sitio estático y función de estadísticas'"
+
+[[redirects]]
+  from = "/api/radio"
+  to = "/.netlify/functions/radio"
+  status = 200
